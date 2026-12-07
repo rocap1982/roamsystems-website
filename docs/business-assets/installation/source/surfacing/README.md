@@ -111,7 +111,14 @@ Every file carries the fixing centrelines. A mirrored or misplaced insert theref
 
 `dxf_check_sheet.py` draws the check PDF from the DXF files themselves.
 
-Delivered as `T6_LWB_underside_DXF_sections.zip`.
+Delivered as `T6_LWB_underside_DXF_sections.zip`. Issue 2 (`..._issue2.zip`) passes a plate width of 100 as the fifth argument and adds the plate-edge cuts at X ±507 and ±607.
+
+Finding from issue 2:
+- A 100mm plate centred on either bolt row cannot lie flat on the floor from hole 1 to hole 5.
+- A diagonal member runs forward and outboard about 70 to 100mm below the floor. Its edge crosses Z 123 at the plate's inboard edge, Z 213 at the bolt row and Z 294 at the outboard edge.
+- A transverse crossmember lies about 70mm below the floor, with its front wall at Z 328 to 333.
+- Both sides agree within 5mm.
+- Holes 1 to 3 are on floor panel just outboard of the diagonal member. Hole 3 is about 19mm from its edge. Hole 4 is over the crossmember.
 
 Run:
 - `python dxf_sections.py <SCANNED>.stl <INFILL>.stl <with_fixings>_fixings.json <out dir>`

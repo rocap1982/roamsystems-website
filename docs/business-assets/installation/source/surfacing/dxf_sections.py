@@ -1,6 +1,8 @@
 """DXF section profiles of the T6 LWB underside for sketching in SolidWorks.
 
-python dxf_sections.py <SCANNED_mesh.stl> <INFILL_mesh.stl> <fixings.json> <out dir>
+python dxf_sections.py <SCANNED_mesh.stl> <INFILL_mesh.stl> <fixings.json> <out dir> [plate width mm]
+
+With a plate width, also cuts both edges of a plate of that width centred on each bolt row.
 
 Model frame (same as the light set): X across (0 = mirror plane, exhaust side -X), Y up (0 = floor
 panel underside), Z forward (seat heel at Z 11). Millimetres.
@@ -97,25 +99,34 @@ for st in sorted(set((n, d, z) for s, n, d, x, z in FIX)):
     txt(msp, 'member inner wall X %.0f' % WALL[0], WALL[0] + 5, -295, 5); txt(msp, 'X %.0f' % WALL[1], WALL[1] + 5, -295, 5)
     fn = os.path.join(out, 'TRANS_Z%03d_fixing%d.dxf' % (round(z), n)); doc.saveas(fn)
     summary.append((os.path.basename(fn), ns, ni, S_, I_))
-# longitudinal: one per bolt row
-for x, side in ((-ROW, 'minusX_exhaust_side'), (ROW, 'plusX')):
+# longitudinal: one per bolt row, plus both edges of a plate of width PLATE centred on each row
+PLATE = float(sys.argv[5]) if len(sys.argv) > 5 else 0.0
+LONGS = []
+for row, side in ((-ROW, 'minusX_exhaust_side'), (ROW, 'plusX')):
+    LONGS.append((row, row, 'ON BOLT ROW X %+.0f (%s)' % (row, side.replace('_', ' ')), 'LONG_X%+04d_%s.dxf' % (round(row), side)))
+    if PLATE:
+        h = PLATE / 2; sg = np.sign(row)
+        for x, edge in ((row - sg * h, 'inboard'), (row + sg * h, 'outboard')):
+            LONGS.append((x, row, 'AT X %+.0f: %s EDGE OF A %.0fmm PLATE CENTRED ON BOLT ROW X %+.0f (%s)' % (x, edge.upper(), PLATE, row, side.replace('_', ' ')),
+                          'LONG_X%+04d_%s_plate_%s_edge.dxf' % (round(x), side, edge)))
+for x, row, what, name in LONGS:
     to2d = lambda P: np.c_[-P[:, 2], P[:, 1]]
     S_ = cut(scan, [x, 0, 0], [1, 0, 0], to2d); I_ = cut(inf, [x, 0, 0], [1, 0, 0], to2d)
     doc = new_doc(); msp = doc.modelspace()
     ns = add_polys(msp, S_, 'SCAN_measured'); ni = add_polys(msp, I_, 'INFILL_inferred')
     for s, n, d, fxx, z in FIX:
-        if fxx != x: continue
+        if fxx != row: continue
         msp.add_line((-z, 40), (-z, -120), dxfattribs={'layer': 'FIXINGS'})
         for e in (-HOLE / 2, HOLE / 2): msp.add_line((-z + e, 5), (-z + e, -5), dxfattribs={'layer': 'FIXINGS'})
         txt(msp, str(n), -z - 3, 45, 7)
     msp.add_line((-1250, 0), (300, 0), dxfattribs={'layer': 'REFERENCE'})
     msp.add_line((-HEEL, 60), (-HEEL, -300), dxfattribs={'layer': 'REFERENCE'})
     txt(msp, 'heel Z %.0f' % HEEL, -HEEL + 3, -295, 5)
-    txt(msp, 'LONGITUDINAL SECTION ON BOLT ROW X %+.0f (%s). Seen from +X (Right view): FORWARD IS TO THE LEFT.' % (x, side.replace('_', ' ')), -1250, 120, 8)
+    txt(msp, 'LONGITUDINAL SECTION %s. Seen from +X (Right view): FORWARD IS TO THE LEFT.' % what, -1250, 120, 8)
     txt(msp, 'Sketch plane: Right Plane offset %.0fmm (to X %+.0f). DXF x = -Z, y = model Y. Insert at sketch origin.' % (abs(x), x), -1250, 105)
-    txt(msp, 'White = scan (measured). Red dashed = infill (inferred, not measured). Green = fixings 1-6 centrelines, 12.5 hole edges.', -1250, 93)
+    txt(msp, 'White = scan (measured). Red dashed = infill (inferred, not measured). Green = fixings 1-6 of row X %+.0f (centrelines, 12.5 hole edges)%s.' % (row, '' if x == row else ', projected onto this plane'), -1250, 93)
     txt(msp, '<- FORWARD', -1200, 60, 8); txt(msp, 'Y 0 = floor panel underside', 100, 4)
-    fn = os.path.join(out, 'LONG_X%+04d_%s.dxf' % (round(x), side)); doc.saveas(fn)
+    fn = os.path.join(out, name); doc.saveas(fn)
     summary.append((os.path.basename(fn), ns, ni, S_, I_))
 for fn, ns, ni, S_, I_ in summary:
     print(fn, 'scan segments', ns, 'infill segments', ni)
