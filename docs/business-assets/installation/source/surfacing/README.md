@@ -75,3 +75,19 @@ Result `T6_LWB_underside_with_fixings.step` (136.9MB, zip 29.5MB), read back:
 - All 12 fixings are present, each axis within 0.02mm of the table.
 - The two rows mirror each other about X 0 to 0.000mm.
 - The fixings, axes, bolt-end markers and wall lines all carry their colours in the file.
+
+## Light set for SolidWorks (07/12/2026)
+
+The owner's SolidWorks 2025 would not open `T6_LWB_underside_surfaces.step`. The STEP models hold 10,000 to 20,000 small trimmed faces and up to 1.9 million STEP entities. Cropping to the seat zone keeps about 80% of the faces, so it does not help.
+
+The light set, `T6_LWB_underside_SW_light.zip` (22.8MB), contains:
+- `1_..._SCANNED_mesh.stl`: 600,519 triangles. These are the scan triangles `final_build.py` used, moved into the level frame. Median 0.27mm from the STEP body.
+- `2_..._INFILL_inferred_mesh.stl`: 120,599 triangles. This is inferred, not measured.
+- `3_T6_LWB_seat_fixings_and_references.step`: 41 faces. It holds the fixings, axes, scanned bolt ends, member wall lines and centreline. It is taken text-for-text from `T6_LWB_underside_with_fixings.step`.
+- `0_READ_ME_FIRST.txt`: the SolidWorks import steps. Import the STL as a graphics body, in millimetres.
+
+Run:
+- `python export_sw_mesh.py <closed2 prefix> frame_corr.json <out dir>`
+- `python split_step_bodies.py T6_LWB_underside_with_fixings.step`
+
+`split_step_bodies.py` writes one STEP per body group. It copies the entity text unchanged, keeping only what each body references, so nothing is re-approximated. Only group 4 (the fixings) was delivered. The new-scan body alone is still 8,647 faces and 61MB.
