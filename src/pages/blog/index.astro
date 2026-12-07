@@ -12,6 +12,10 @@ const categoryColors: Record<string, string> = {
   certification: 'bg-roam-orange/10 text-roam-orange',
   news: 'bg-gray-100 text-gray-800',
 };
+
+// The category value stays "certification" (it is in every post's front
+// matter); the badge says "Testing". The seat is M1 tested, not certified.
+const categoryLabels: Record<string, string> = { certification: 'Testing' };
 ---
 
 <Layout title="Blog" description="Guides, tips, and insights about campervan furniture, M1 testing, and van conversions. Expert advice from ROAM Systems.">
@@ -32,7 +36,7 @@ const categoryColors: Record<string, string> = {
       ) : (
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {posts.map((post) => {
-            const categoryLabel = post.data.category.charAt(0).toUpperCase() + post.data.category.slice(1);
+            const categoryLabel = categoryLabels[post.data.category] ?? post.data.category.charAt(0).toUpperCase() + post.data.category.slice(1);
             const badgeClass = categoryColors[post.data.category] || 'bg-gray-100 text-gray-800';
             const formattedDate = post.data.publishedDate.toLocaleDateString('en-GB', {
               day: 'numeric',
