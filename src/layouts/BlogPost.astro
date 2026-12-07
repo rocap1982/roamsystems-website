@@ -39,7 +39,10 @@ const categoryColors: Record<string, string> = {
   news: 'bg-gray-100 text-gray-800',
 };
 
-const categoryLabel = category.charAt(0).toUpperCase() + category.slice(1);
+// The category value stays "certification" (it is in every post's front
+// matter); the badge says "Testing". The seat is M1 tested, not certified.
+const categoryLabels: Record<string, string> = { certification: 'Testing' };
+const categoryLabel = categoryLabels[category] ?? category.charAt(0).toUpperCase() + category.slice(1);
 const badgeClass = categoryColors[category] || 'bg-gray-100 text-gray-800';
 ---
 
