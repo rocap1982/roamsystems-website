@@ -1,4 +1,4 @@
-"""Handover record to match installation guide Revision B (DRAFT FOR APPROVAL, 7 December 2026).
+"""Handover record to match installation guide Revision B (DRAFT, ON HOLD 7 December 2026, not for issue).
 Changes from mkhandover.py: central fitting, roof rib, rear 8 / front 4 fixings recorded separately.
 Run: python mkhandover_revb.py <out.docx>
 """
@@ -16,7 +16,7 @@ def table(rows, widths=(95, 85)):
         c = t.add_row().cells; c[0].text = a; c[1].text = b
         c[0].width = Mm(widths[0]); c[1].width = Mm(widths[1])
 h('ROAM Systems rear seat system: installation handover record', 14)
-d.add_paragraph('DRAFT FOR APPROVAL, 7 December 2026. To be completed by the installer and given to the vehicle owner with the copies of test summaries VO00269 and VO00270. See installation guide Revision B, section 11.')
+d.add_paragraph('DRAFT, ON HOLD 7 December 2026, not for issue. To be completed by the installer and given to the vehicle owner with the copies of test summaries VO00269 and VO00270. See installation guide Revision B, section 11.')
 h('Vehicle')
 table([('Registration', ''), ('Make, model and year', ''), ('Wheelbase (SWB / LWB)', ''), ('Rear doors (tailgate / barn doors)', '')])
 h('Installation')

@@ -1,4 +1,4 @@
-"""ROAM rear seat installation guide, Revision B DRAFT FOR APPROVAL (7 December 2026).
+"""ROAM rear seat installation guide, Revision B DRAFT, ON HOLD 7 December 2026: NOT FOR ISSUE.
 
 Built from mkguide2.py (Revision A, text approved 13/11/2026, back to draft
 15/11/2026). Every clause that differs from Revision A is listed, with the
@@ -34,7 +34,7 @@ def quote(text):
     p = d.add_paragraph(); p.paragraph_format.left_indent = Mm(8); r = p.add_run('“' + text + '”'); r.italic = True; return p
 
 d.add_heading('ROAM Systems rear seat system: installation guide', 0)
-para('Generic guide for experienced vehicle converters. Revision B DRAFT FOR APPROVAL, 7 December 2026. Not to be issued until approved by Romark Engineering Limited. Figures given for the VW Transporter T6 come from one T6 LWB measured by ROAM Systems; a trial installation has not yet been carried out. Replaces Revision A (draft, not issued) and the installation guide dated May 2025.', bold=True)
+para('Generic guide for experienced vehicle converters. Revision B DRAFT, ON HOLD 7 December 2026: NOT FOR ISSUE. The seat position and underfloor plates are being redesigned around an underbody spreader. Not to be issued until approved by Romark Engineering Limited. Figures given for the VW Transporter T6 come from one T6 LWB measured by ROAM Systems; a trial installation has not yet been carried out. Replaces Revision A (draft, not issued) and the installation guide dated May 2025.', bold=True)
 para('ROAM Systems is a trading name of Romark Engineering Limited. sales@roamsystems.co.uk')
 
 d.add_heading('1. Who this guide is for', 1)
@@ -196,7 +196,7 @@ d.save(sys.argv[1])
 # ---------------- change table for owner approval ----------------
 CHANGES = [
  ('Cover', 'Revision A DRAFT, 15 November 2026. NOT FOR ISSUE: fixings, spreader plates and position figures are to be confirmed on a vehicle.',
-  'Revision B DRAFT FOR APPROVAL, 7 December 2026. Not to be issued until approved by Romark. T6 figures come from one T6 LWB; a trial installation has not yet been carried out.',
+  'Revision B DRAFT, ON HOLD 7 December 2026: NOT FOR ISSUE. Not to be issued until approved by Romark. T6 figures come from one T6 LWB; a trial installation has not yet been carried out.',
   'Tells the installer plainly what the figures rest on. DECIDE: keep or remove the "no trial installation" sentence.'),
  ('3', 'Each ski has 6 fixing holes, 12 in total. All 12 must be used.',
   'Holes numbered 1 to 6 from the heel; centres 19, 55, 169, 301, 431, 625mm; rows 1114mm apart. Rear 8 (holes 1–4) always; front 4 (holes 5–6) wherever reachable.',
@@ -216,7 +216,7 @@ CHANGES = [
  ('7', '(not covered)', 'T6 LWB: hole 6 on each side sits above a rear shock absorber; it can be drilled into the void; check plate, bolt end and nut clear the shock and its mount.',
   'Owner correction 17/11 (L6 drillable). The 19/11 scan with the seat central puts both front fixings over the shocks. CHECK: the right side has the same void as the left.'),
  ('7', 'Underfloor plates: 12 spreader plates plus LH/RH chassis plates.', 'Unchanged.',
-  'INTERIM, approved 07/12: your 17/11 layout (one underbody spreader per side for holes 1–5, own plate at hole 6) replaces this once it is designed and trial fitted.'),
+  'WITHDRAWN 07/12 (was INTERIM, approved 07/12). The bolt-row scan sections show per-bolt plates would leave holes 1, 2, 3 and 5 on floor panel. Your 17/11 layout (one underbody spreader per side for holes 1–5, own plate at hole 6) is now the basis of the redesign.'),
  ('7', 'Make sure no hole will damage ... the exhaust.', 'Adds: on the measured T6 LWB the exhaust runs close under hole 2 on one side.',
   'Underbody scan 19/11: exhaust underside about 210–225mm below the floor, directly under hole 2 on the exhaust side.'),
  ('8', 'Keep the drill bit perpendicular to the floor.',
@@ -235,7 +235,8 @@ from docx.enum.section import WD_ORIENT
 cs.orientation = WD_ORIENT.LANDSCAPE; cs.page_width, cs.page_height = Mm(297), Mm(210)
 c.styles['Normal'].font.name = 'Calibri'; c.styles['Normal'].font.size = Pt(9)
 c.add_heading('Installation guide Revision B: changes from Revision A, for owner approval', 1)
-c.add_paragraph('7 December 2026. Revision B keeps every Revision A clause except those listed. Items marked DECIDE or CHECK need your answer before issue.')
+p = c.add_paragraph(); r = p.add_run('ON HOLD (owner, 7 December 2026). The bolt-row scan sections show no seat hole reaches the rear chassis section on the measured T6 LWB, and per-bolt plates would put holes 1, 2, 3 and 5 on each side on floor panel. Revision B will not be issued. The seat position and underfloor plates are to be redesigned around the underbody spreader, and the guide will then state one position.'); r.bold = True
+c.add_paragraph('7 December 2026. Revision B keeps every Revision A clause except those listed. Items marked DECIDE or CHECK are kept for the redesign.')
 t = c.add_table(rows=1, cols=4); t.style = 'Table Grid'
 for cell, h in zip(t.rows[0].cells, ('Section', 'Revision A', 'Revision B', 'Why / decision')):
     cell.text = ''; r = cell.paragraphs[0].add_run(h); r.bold = True
