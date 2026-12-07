@@ -91,3 +91,28 @@ Run:
 - `python split_step_bodies.py T6_LWB_underside_with_fixings.step`
 
 `split_step_bodies.py` writes one STEP per body group. It copies the entity text unchanged, keeping only what each body references, so nothing is re-approximated. Only group 4 (the fixings) was delivered. The new-scan body alone is still 8,647 faces and 61MB.
+
+## DXF section profiles (07/12/2026)
+
+`dxf_sections.py` cuts the light-set meshes at the two bolt rows (X ±557) and at the six fixing stations (Z 30/66/180/312/442/636). It writes one DXF per section, with these layers:
+- SCAN_measured
+- INFILL_inferred
+- FIXINGS
+- REFERENCE
+- TEXT
+
+The polylines are simplified to 0.2mm, and fragments under 1mm are dropped.
+
+Axes:
+- Transverse files: DXF x = X, DXF y = Y. They go on a Front Plane offset.
+- Longitudinal files: DXF x = -Z, DXF y = Y, so forward is to the left. They go on a Right Plane offset.
+
+Every file carries the fixing centrelines. A mirrored or misplaced insert therefore shows up against the fixings STEP.
+
+`dxf_check_sheet.py` draws the check PDF from the DXF files themselves.
+
+Delivered as `T6_LWB_underside_DXF_sections.zip`.
+
+Run:
+- `python dxf_sections.py <SCANNED>.stl <INFILL>.stl <with_fixings>_fixings.json <out dir>`
+- `python dxf_check_sheet.py <out dir> <out dir>/0_section_check_sheet.pdf`
