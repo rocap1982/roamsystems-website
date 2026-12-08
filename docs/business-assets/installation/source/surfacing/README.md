@@ -170,3 +170,13 @@ Lowest edge point:
 The left and right profiles agree within p90 2.4mm. The exceptions are the vertical steps, where they differ by a few mm in Z.
 
 Run: `python leg_profiles.py <SCANNED>.stl <fixings.json> <out dir> [width] [max thickness] [z0] [z1]`
+
+Issue 2 (08/12/2026, `T6_LWB_spreader_channel_leg_profiles_issue2_5mm.zip`): the owner set 5mm mild steel. It was run as `leg_profiles.py ... 100 5 5 570`, i.e. a 5mm band, starting at Z 5 to clear the rear section face slope.
+
+Read back against 10M scan points, the minimum gap is +0.04mm.
+
+Lowest edges:
+- Inboard -78.2 / -78.1, at Z about 320.
+- Outboard -70.7 (Z 5) / -69.0.
+
+The web's outside face must sit at least the minimum leg height below -78.2. With a 25 / 30 / 35mm minimum, the web outside is at -103 / -108 / -113 and the tallest leg is 107 / 112 / 117mm. The exhaust top under the -X strip is at Y -159.
