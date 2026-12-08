@@ -180,3 +180,38 @@ Lowest edges:
 - Outboard -70.7 (Z 5) / -69.0.
 
 The web's outside face must sit at least the minimum leg height below -78.2. With a 25 / 30 / 35mm minimum, the web outside is at -103 / -108 / -113 and the tallest leg is 107 / 112 / 117mm. The exhaust top under the -X strip is at Y -159.
+
+## First-off spreader channels, issue A (08/12/2026)
+
+Owner, 08/12/2026:
+- On a straight punch, channel legs must be about 10-15mm shorter than the base, or the first leg hits the punch on bend 2.
+- Romark has a 472 deep-channel gooseneck punch.
+- 5mm mild steel goes on a 50 vee, so as not to over-ton the 472.
+
+`channel_firstoff.py` builds, per side:
+- the laser flat DXF: outline and Ø14 holes on the bolt row, no bend lines, Romark naming;
+- the folded STEP: CadQuery, not a native SolidWorks part;
+- a check and brake sheet;
+- a 1:1 A4 template to hold against the 472, showing the channel at the end of bend 2.
+
+It reads the issue 2 leg edges (`_legs.npy`).
+
+How the geometry is set:
+- Web underside = lowest leg edge on that channel − shortest leg.
+- Flat half-width = 50 + leg outside height − BD.
+- Fold lines are at 50 − BD/2 from the hole line.
+
+Run: `python channel_firstoff.py <SCANNED>.stl <_legs.npy> <fixings.json> <out dir> --bd 10.5 --ri 8.33 --hmin 36 --vee 50 [--cap1 H] [--ref RJ...]`
+
+Issue A is provisional:
+- BD 10.5 and inside radius 8.33 are the Amada live master for SPH 5mm V50. The shop chart has no 5mm mild steel 50 vee row.
+- Shortest leg 36 is 0.7 × vee, the geometric minimum for a 90° air bend. It is not a shop figure.
+
+Results:
+- Web underside Y −114.45 (EXH) / −114.41 (OPP).
+- Inboard legs 36–116 (folded first). Outboard legs 43.5–118.4 (EXH) / 45.1–116.5 (OPP).
+- DXF read back 0.0mm.
+- STEP volume 0.6% over the flat, fully explained by K 0.39 against the CAD mid-plane.
+- Nothing scanned inside the channels below 33mm above the web, or within 30mm under it.
+
+`--cap1` caps the first-folded leg if the 472 does not clear it.
