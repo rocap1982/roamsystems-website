@@ -146,3 +146,27 @@ How a 100mm washer would sit:
 - Hole 3: it reaches the diagonal member, 70mm below the floor.
 - Hole 4: only about a third of the disc bears on the crossmember underside (Y -69/-70).
 - Hole 5: 75% of the disc is within 2mm of the floor; the floor beads stand up to 9mm.
+
+## Spreader channel leg profiles (08/12/2026)
+
+Owner's scheme: a folded channel on each side, centred on the bolt row X ±557. That is half of the 1113.96 seat hole centres, from the underbody centreline X 0. The legs are profiled to the underside.
+
+The centreline is already in the model:
+- The mirror plane is X 0.
+- The member inner walls are at ±375.
+- The scanned seat bolt ends centre at X +0.15.
+
+`leg_profiles.py` cuts each leg band, from the outer face inward by up to 6mm, with planes 1mm apart. At each 1mm of Z it takes the lowest surface, ignoring Y below -135 (exhaust) and above +20. It then erodes the result ±1mm in Z, simplifies to 0.3mm and lowers it 0.3mm.
+
+Delivered as `T6_LWB_spreader_channel_leg_profiles.zip`. It covers a 100mm channel (faces at ±507 and ±607), from Z 2 to 570.
+
+Read back from the DXF against 10M scan points, the minimum gap is +0.08mm, so no leg rises above the scan.
+
+Lowest edge point:
+- Inboard legs: -78.5, at Z about 320.
+- Outboard +X: -72.2, at Z 2.
+- Outboard -X: -86.6, at Z 2, on the rear section face.
+
+The left and right profiles agree within p90 2.4mm. The exceptions are the vertical steps, where they differ by a few mm in Z.
+
+Run: `python leg_profiles.py <SCANNED>.stl <fixings.json> <out dir> [width] [max thickness] [z0] [z1]`
