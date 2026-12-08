@@ -123,3 +123,26 @@ Finding from issue 2:
 Run:
 - `python dxf_sections.py <SCANNED>.stl <INFILL>.stl <with_fixings>_fixings.json <out dir>`
 - `python dxf_check_sheet.py <out dir> <out dir>/0_section_check_sheet.pdf`
+
+## Spreader check (08/12/2026)
+
+`spreader_check.py` works from the scanned mesh. It takes the lowest scanned surface per 2mm cell, seen from below. The design under test is a front-to-back spreader under a 100mm strip on each bolt row, with 21.3 x 3.2 crush tubes up to the floor and 100mm washers or profiled plates at the floor end.
+
+Both sides agree within a few mm.
+
+Lowest structure under the strip, holes 1 to 5:
+- About Y -69 to -72 across most of the strip.
+- Y -79 at the inboard edge.
+- The -86 to -89 reading at the row is next to hole 4 and is probably the existing bolt end.
+
+Limits along the strip:
+- Rear section face at Y -80: Z -15 / -7 / +1 (inboard / row / outboard).
+- At the front, structure drops below Y -60 from Z 575, so hole 6 (Z 636) is beyond the reach of a spreader at this level.
+- The exhaust top under the -X strip is at Y -159.
+
+How a 100mm washer would sit:
+- Hole 1: it reaches back over the rear section.
+- Holes 1 and 2: the washers overlap each other (centres 36mm apart).
+- Hole 3: it reaches the diagonal member, 70mm below the floor.
+- Hole 4: only about a third of the disc bears on the crossmember underside (Y -69/-70).
+- Hole 5: 75% of the disc is within 2mm of the floor; the floor beads stand up to 9mm.
