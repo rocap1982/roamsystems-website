@@ -57,8 +57,9 @@ Our [Kitchen Pod Package](/products/kitchen-pod-campervan-package) is available 
 - Aluminium chassis with lightweight ply doors
 - Blum soft-close hinges
 - Solid oak (18mm) or acrylic worktop
+- LED light strip
 
-It is supplied as the kitchen carcass, doors and worktop only. The hob, sink and other appliances are not included.
+It is supplied as the kitchen carcass, doors, worktop and LED light strip only. The hob, sink and other appliances are not included.
 
 The [Aluminium Overhead Locker](/products/aluminium-overhead-locker) is sold separately and can be fitted directly above for additional storage — useful for plates, mugs, and dry food. It features Blum soft-close hinges and water-resistant LED lighting underneath.
 

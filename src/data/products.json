@@ -430,10 +430,10 @@
       "renault-trafic",
       "nissan-primastar"
     ],
-    "description": "Campervan kitchen pod with an aluminium chassis, lightweight ply doors and a solid oak or acrylic worktop. Available in SWB and LWB versions. Supplied as the kitchen carcass, doors and worktop only. Appliances and sink are not included.",
-    "note": "You receive the kitchen carcass, doors and worktop only. The hob, oven, sink, tap and all other appliances and accessories are not included. Photos show an earlier kitchen fitted with appliances and are for illustration only. New photos to follow.",
+    "description": "Campervan kitchen pod with an aluminium chassis, lightweight ply doors and a solid oak or acrylic worktop. Available in SWB and LWB versions. Supplied as the kitchen carcass, doors, worktop and LED light strip only. Appliances and sink are not included.",
+    "note": "You receive the kitchen carcass, doors, worktop and LED light strip only. The hob, oven, sink, tap and all other appliances and accessories are not included. Photos show an earlier kitchen fitted with appliances and are for illustration only. New photos to follow.",
     "features": [
-      "Includes kitchen carcass, doors and worktop",
+      "Includes kitchen carcass, doors, worktop and LED light strip",
       "Aluminium chassis with lightweight ply doors",
       "Blum soft-close hinges",
       "Solid oak (18mm) or acrylic worktop",
@@ -445,6 +445,7 @@
       "Doors": "Lightweight ply",
       "Worktop": "Solid oak (18mm) or acrylic",
       "Hinges": "Blum soft-close",
+      "Lighting": "LED light strip",
       "Not included": "Hob, oven, sink, tap or any other appliance"
     },
     "variants": [

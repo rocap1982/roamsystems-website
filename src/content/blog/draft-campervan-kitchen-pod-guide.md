@@ -81,7 +81,7 @@ Campervan kitchens get hammered. Heat from cooking, moisture from washing up, kn
 
 A kitchen pod's storage needs to cover three things: cookware, food, and the bits-and-pieces that always end up homeless (tea towels, lighters, cutlery, washing-up liquid).
 
-The [Kitchen Pod Campervan Package](/products/kitchen-pod-campervan-package) is the kitchen carcass, doors and worktop. Adding our overhead locker, sold separately, gives you a clear separation: heavy items (pans, stove) in the lower pod, lighter and more frequently accessed items (mugs, food) in the locker above. That split is much more usable than a single tall cupboard.
+The [Kitchen Pod Campervan Package](/products/kitchen-pod-campervan-package) is the kitchen carcass, doors, worktop and LED light strip. Adding our overhead locker, sold separately, gives you a clear separation: heavy items (pans, stove) in the lower pod, lighter and more frequently accessed items (mugs, food) in the locker above. That split is much more usable than a single tall cupboard.
 
 For drier goods and longer trips, pairing a pod with under-bed storage like our [Central Under Bed Pull-Out Drawer Storage](/products/central-under-bed-pull-out-drawer-storage) (200+ litres) or [Rear Pull-Out Drawer Storage System](/products/rear-pull-out-drawer-storage-system) (330+ litres) gives you proper pantry space without crowding the kitchen footprint.
 
