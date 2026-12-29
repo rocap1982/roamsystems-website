@@ -2,6 +2,7 @@
 title: "VW Transporter Campervan Furniture Guide: T5, T6 & T6.1"
 description: "Complete guide to choosing campervan furniture for your VW Transporter T5, T6, or T6.1. Seating frames, kitchen pods, storage solutions and upholstery options."
 publishedDate: 2026-03-15
+updatedDate: 2026-12-29
 author: "ROAM Systems"
 category: "guides"
 tags: ["VW Transporter", "T5", "T6", "T6.1", "campervan furniture", "buying guide"]
@@ -22,7 +23,7 @@ The cargo area is wide enough for a comfortable double bed, long enough for a ki
 
 ## Choosing a Seating Frame
 
-The rear seating frame is the foundation of your conversion. It provides the seating for travelling, the bed base for sleeping, and in many cases, storage space underneath. Getting this right is critical.
+The rear seating frame is the foundation of your conversion. It provides the belted travel seat, the bed base for sleeping, and in many cases, storage space underneath. Getting this right is critical.
 
 ### Check How the Seat Has Been Tested
 
@@ -30,13 +31,15 @@ If you plan to carry passengers in the rear of your campervan, check how the sea
 
 The rear travel seat of our U-shape frame has been independently pull tested for seat belt anchorage strength to ECE R14.09. Read our article on [M1 and ECE R14.09](/blog/why-m1-certification-matters) for what the test covers and what it does not.
 
+The frame carries a maximum of two rear passengers when travelling, one in each belted seat. The side benches have no seat belts, are untested, and are for stationary use only.
+
 ### Rock and Roll vs U-Shape
 
 The two most common seating configurations for a VW Transporter are:
 
 **Rock and roll beds** fold flat to create a sleeping platform across the width of the van. They are simple, well-proven, and widely available. However, they typically seat passengers in a forward-facing row, which limits the social layout of the living space.
 
-**U-shape (or L-shape) seating** wraps around the rear of the van, creating a lounge-style area where passengers face each other. This layout is far more sociable for eating, relaxing, and spending time together. When converted to a bed, U-shape frames can offer a larger sleeping area.
+**U-shape (or L-shape) seating** wraps around the rear of the van, creating a lounge-style area where people can face each other when the van is parked. This layout is more sociable for eating, relaxing, and spending time together. On our frame only the two belted rear seats can be used while travelling. When converted to a bed, U-shape frames can offer a larger sleeping area.
 
 ROAM Systems manufactures a steel [U-shape seating frame](/products) with an M1 tested rear travel seat. It is designed specifically for the VW T5, T6, and T6.1, and fits both SWB (short wheelbase) and LWB (long wheelbase) models with the appropriate configuration.
 

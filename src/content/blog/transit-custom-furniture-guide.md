@@ -2,6 +2,7 @@
 title: "Ford Transit Custom Campervan Furniture Guide"
 description: "Everything you need to know about fitting quality furniture to your Ford Transit Custom conversion — seating, kitchen pods, storage, and more."
 publishedDate: 2026-03-22
+updatedDate: 2026-12-29
 author: "ROAM Systems"
 category: "guides"
 tags: ["Ford Transit Custom", "Transit Custom conversion", "campervan furniture", "buying guide"]
@@ -28,16 +29,18 @@ The Transit Custom's relatively flat sidewalls and consistent floor profile make
 
 ## Seating With Independent Test Evidence
 
-One of the most common oversights in campervan conversions is rear seating with no test evidence behind it. If you're planning to travel with friends or family in the back, check how the seat has been tested. [UK government guidance](https://www.gov.uk/government/publications/converting-a-van-to-carry-passengers-in-the-rear/converting-a-van-to-carry-passengers-in-the-rear) says additional seats should be fitted securely, and that seat belt anchorage points should be capable of withstanding the high forces of an impact. The rear travel seat of our U-shape frame has been independently pull tested for seat belt anchorage strength to **ECE R14.09**.
+One of the most common oversights in campervan conversions is rear seating with no test evidence behind it. If you're planning to carry passengers in the back, check how the seat has been tested. [UK government guidance](https://www.gov.uk/government/publications/converting-a-van-to-carry-passengers-in-the-rear/converting-a-van-to-carry-passengers-in-the-rear) says additional seats should be fitted securely, and that seat belt anchorage points should be capable of withstanding the high forces of an impact. The rear travel seat of our U-shape frame has been independently pull tested for seat belt anchorage strength to **ECE R14.09**.
 
 Our [M1 Tested U-Shape Seating Frame](/products/m1-certified-u-shape-seating-frame) is designed to fit the Ford Transit Custom alongside VW T5, T6, and T6.1. It includes:
 
-- Integrated 3-point seatbelts
+- Two rear travel seats, each with an integrated 3-point seatbelt
 - ISOFIX mounting points for child seats
 - Laser-cut precision steel construction with textured black powder-coat finish
 - Quick conversion from seating to sleeping configuration
 
-The frame is available in Standard and Full Width configurations. The sleeping length extends to 170cm, which works well for most adults in the Transit Custom's load area.
+Both configurations, Standard and Full Width, carry a maximum of two rear passengers when travelling. The side benches have no seat belts, are untested, and are for stationary use only.
+
+The sleeping length is 170cm (about 5ft 7in). Check that against your own height before ordering.
 
 For a complete finish, our [Full Upholstery Kit](/products/full-upholstery-kit-rear-seating-only) is made to order with over 100 fabric choices, including the Christina Marrone range. The cushions use dual-density foam — 25mm soft blue foam over 25mm firm chip foam — for proper support whether you're seated during the day or sleeping overnight.
 

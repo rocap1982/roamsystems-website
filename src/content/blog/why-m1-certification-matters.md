@@ -2,7 +2,7 @@
 title: "Why M1 Testing Matters for Your Campervan"
 description: "M1 and ECE R14.09 explained for campervan seating: what a seat belt anchorage pull test involves, what it does not cover, and what to ask a supplier."
 publishedDate: 2026-03-15
-updatedDate: 2026-11-13
+updatedDate: 2026-12-29
 author: "ROAM Systems"
 category: "certification"
 tags: ["M1 testing", "safety", "ECE R14.09", "campervan seating"]
@@ -54,7 +54,7 @@ ROAM Systems seating frames are designed and manufactured by Romark Engineering 
 
 Both were static pull tests, with the seat fixed to a steel plate test structure with 12 M12 bolts. They were not carried out in a vehicle and they are not crash tests.
 
-The side bench sections are untested and for stationary use only.
+The frame carries a maximum of two rear passengers when travelling, one in each belted seat. The side bench sections have no seat belts, are untested, and are for stationary use only.
 
 We publish the test documents on our [testing page](/certifications).
 

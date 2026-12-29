@@ -21,11 +21,12 @@
       "renault-trafic",
       "nissan-primastar"
     ],
-    "description": "Transform your campervan interior with our exclusive M1 Tested U-Shape Seating Frame, designed for safety, comfort, and versatility. Steel frame with integrated 3-point belts and ISOFIX on the rear travel seat. The rear travel seat is independently pull tested for seat belt anchorage strength to ECE R14.09. Side bench sections are untested and for stationary use only. Available in Standard and Full Width configurations.",
+    "description": "Transform your campervan interior with our exclusive M1 Tested U-Shape Seating Frame, designed for safety, comfort, and versatility. Steel frame with integrated 3-point belts and ISOFIX on the rear travel seat. Carries a maximum of two rear passengers when travelling. The rear travel seat is independently pull tested for seat belt anchorage strength to ECE R14.09. Side bench sections are untested and for stationary use only. Available in Standard and Full Width configurations.",
     "metaDescription": "U-shape campervan seating — steel frame, 3-point belts and ISOFIX. Rear travel seat independently pull tested for seat belt anchorage strength to ECE R14.09.",
     "features": [
       "Rear travel seat M1 tested to ECE R14.09 (seat belt anchorage pull test)",
-      "Integrated 3-point seatbelts and ISOFIX points",
+      "Two rear travel seats, each with a 3-point seatbelt, plus two ISOFIX places",
+      "Maximum two rear passengers when travelling (Standard and Full Width)",
       "Laser-cut, precision-engineered steel construction",
       "Textured black powder-coated finish",
       "Quick conversion from seating to sleeping",
@@ -33,6 +34,7 @@
       "Compatible with storage units, cushion boards, and aluminium panels"
     ],
     "specs": {
+      "Rear Travel Seats": "2 (belted)",
       "Max Frame Width": "158 cm",
       "Inner Arch Width": "123 cm",
       "Max Frame Length": "193.5 cm",
@@ -67,7 +69,7 @@
       "/images/products/m1-certified-u-shape-seating-frame-2.jpg"
     ],
     "note": "Price is for the 3-piece frame system only. Photos may show optional extras (under-bed drawer storage, rear pull-out units) which are sold separately.",
-    "safetyNote": "M1 testing (ECE R14.09 seat belt anchorage pull test) applies only to the rear section with the seat belts and ISOFIX. Side bench sections are untested and for stationary use only — passengers must not travel on unbelted seating.",
+    "safetyNote": "Maximum two rear passengers when travelling, one in each belted seat. M1 testing (ECE R14.09 seat belt anchorage pull test) applies only to the rear section with the seat belts and ISOFIX. Side bench sections are untested and for stationary use only — passengers must not travel on unbelted seating.",
     "headClearanceNote": "Head clearance: in the rear travel seat, a seated occupant's head can be close to the D pillar (the rear structural pillar of the van). How close depends on the vehicle and on where the seat is installed. At the rearmost positions the seat suits children and occupants up to approximately 1.68m (5ft 6in). Taller occupants need the seat installed further forward so that their head is clear of the D pillar. Head clearance is not covered by the tests. Your installer must check it for the tallest person who will travel in the seat.",
     "leadTime": "Lead time: 2-4 weeks for stocked items from order confirmation."
   },

@@ -2,6 +2,7 @@
 title: "U-Shape Seating vs Rock and Roll Bed: Which Is Right for You?"
 description: "Comparing U-shape seating and rock and roll beds for campervan conversions — which layout suits your build, budget, and how you actually use your van."
 publishedDate: 2026-03-24
+updatedDate: 2026-12-29
 author: "ROAM Systems"
 category: "guides"
 tags: ["campervan seating", "U-shape seating frame", "rock and roll bed", "campervan layout", "conversion guide"]
@@ -27,8 +28,7 @@ Rock and roll beds have been a staple of campervan conversions for decades. They
 - Works well in shorter wheelbase vans where space is tight
 
 **Typical limitations:**
-- Seating is usually limited to two or three passengers
-- No ability to seat a group for eating or socialising
+- Seating is a single forward-facing row, so it is less suited to eating or socialising around a table when parked
 - Sleeping length is often constrained by the seat position in the van
 - Test evidence varies between manufacturers — ask for the test documents
 
@@ -36,17 +36,18 @@ Rock and roll beds have been a staple of campervan conversions for decades. They
 
 A U-shape seating frame creates a three-sided seating area at the rear of the van, typically with an optional table in the centre. The seats fold flat to form a sleeping area.
 
-ROAM Systems' [M1 Tested U-Shape Seating Frame](/products/m1-certified-u-shape-seating-frame) has a rear travel seat that has been independently pull tested for seat belt anchorage strength to ECE R14.09. It includes integrated 3-point seatbelts and ISOFIX points, and is available in Standard and Full Width configurations.
+ROAM Systems' [M1 Tested U-Shape Seating Frame](/products/m1-certified-u-shape-seating-frame) has a rear travel seat that has been independently pull tested for seat belt anchorage strength to ECE R14.09. It has two travel seats, each with an integrated 3-point seatbelt, plus ISOFIX points, and is available in Standard and Full Width configurations.
 
 **Typical advantages:**
-- Seats four to five people comfortably
-- Creates a proper dining area — excellent for families and groups
-- More sociable layout for longer trips
-- Can accommodate a table for working or eating
+- Wrap-around seating when parked
+- Creates a proper dining area when parked
+- More sociable layout once you reach your stop
+- Can accommodate a table for working or eating when parked
 - The ROAM Systems frame includes ISOFIX points for child seats
 - Full-width sleeping platform when converted
 
 **Typical limitations:**
+- The side benches are not travel seats — the ROAM Systems frame carries a maximum of two rear passengers when travelling
 - Higher cost than a rock and roll bed
 - Requires more floor space — better suited to LWB or full-size vans
 - Slightly more complex conversion from seating to sleeping
@@ -64,11 +65,15 @@ The ROAM Systems U-shape frame fits all VW Transporter variants (T5, T6, T6.1) a
 
 ### Travelling with passengers
 
-This is where the two options diverge most significantly. A rock and roll bed typically carries one or two rear passengers. A U-shape carries four or five — the difference between a vehicle that works for a couple and one that works for a family.
+A U-shape does not carry more passengers than its belted seats allow. **The ROAM Systems U-shape frame carries a maximum of two rear passengers when travelling**, one in each of the two belted seats in the rear travel seat. That is the same for the Standard and Full Width configurations.
 
-If you regularly travel with children or friends, the U-shape layout is the more practical and more social choice. The ability to sit around a table together — for a meal, a game, or just a conversation — changes the feel of a trip completely.
+The side bench sections have no seat belts, are untested, and are for stationary use only. Nobody should sit on them while the van is moving. If you need to carry more than two people in the rear, this frame is not the right choice.
 
-For families with young children, the ROAM Systems U-shape also includes ISOFIX anchor points, independently tested to ECE R145, for fitting a compatible child seat. This is not a feature available on most rock and roll beds.
+What the U-shape adds is space when you are parked. The side benches let you sit around a table together for a meal, a game, or a conversation.
+
+If you travel with young children, the rear travel seat has two ISOFIX places, independently tested to ECE R145, for fitting compatible child seats. A child seat uses one of the two travel seats.
+
+For a rock and roll bed, count the seat belts and ask the manufacturer how many positions were tested.
 
 ### Safety testing
 
@@ -100,8 +105,8 @@ There is no universally correct answer, but here is a simple way to think about 
 
 **A U-shape seating frame is likely the better fit if:**
 - You have a long wheelbase van with enough rear depth
-- You travel with family, children, or groups of friends
-- You want a layout that functions as a lounge and dining space
+- You carry no more than two passengers in the rear
+- You want a layout that functions as a lounge and dining space when parked
 - Independent seat belt anchorage testing and ISOFIX points are important to you
 - You want the most versatile use of your rear space
 

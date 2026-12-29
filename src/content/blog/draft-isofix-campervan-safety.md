@@ -41,10 +41,12 @@ The combination of all three is rare in campervan furniture. Most conversion fur
 
 The [M1 Tested U-Shape Seating Frame](/products/m1-certified-u-shape-seating-frame) from ROAM Systems has a rear travel seat that has been independently pull tested for seat belt anchorage strength to ECE R14.09. It includes:
 
-- Integrated 3-point seatbelts
-- ISOFIX anchor points built into the frame
+- Two rear travel seats, each with an integrated 3-point seatbelt
+- Two ISOFIX places built into the rear travel seat
 - Laser-cut, precision-engineered steel construction
 - Available in Standard and Full Width configurations
+
+The frame carries a maximum of two rear passengers when travelling, and a child seat uses one of those two places. The side benches have no seat belts, are untested, and are for stationary use only. Children must never travel on them.
 
 The frame is compatible with all four common conversions: [VW T5](/vehicles/vw-transporter-t5), [VW T6](/vehicles/vw-transporter-t6), [VW T6.1](/vehicles/vw-transporter-t6-1), and the [Ford Transit Custom](/vehicles/ford-transit-custom).
 
@@ -66,9 +68,9 @@ Beyond child seating, family campervans benefit from a few additional considerat
 
 **Corner protection** — soft or rounded furniture edges reduce injury risk if children move around while stationary.
 
-**Stable sleeping platform** — if children sleep in the converted bed, ensure the configuration doesn't create fall hazards. The U-shape frame's sleeping length of 170cm is well-suited to family use, with the frame sides providing natural containment.
+**Stable sleeping platform** — if children sleep in the converted bed, ensure the configuration doesn't create fall hazards. The U-shape frame's sleeping length is 170cm.
 
-**Comfort for longer journeys** — uncomfortable seating means restless children. Our [Full Upholstery Kit](/products/full-upholstery-kit-rear-seating-only) uses dual-density foam (25mm soft blue + 25mm firm chip) that keeps everyone comfortable on longer runs, with over 100 fabric choices to match your interior.
+**Comfort for longer journeys** — uncomfortable seating means restless children. Our [Full Upholstery Kit](/products/full-upholstery-kit-rear-seating-only) uses dual-density foam (25mm soft blue + 25mm firm chip) with over 100 fabric choices to match your interior.
 
 ## Summary
 
@@ -76,7 +78,7 @@ Travelling with children in a campervan is completely achievable with the right 
 
 - The rear travel seat has been **M1 tested** (ECE R14.09 seat belt anchorage pull test)
 - **ISOFIX anchor points** are present and correctly rated
-- **3-point seatbelts** are fitted for all seating positions
+- **3-point seatbelts** are fitted at every position used while travelling, and nobody travels on an unbelted bench
 - Your chosen **child seat is compatible** with the specific ISOFIX installation
 
 If you're building a new conversion or upgrading an existing one, the [M1 Tested U-Shape Seating Frame](/products/m1-certified-u-shape-seating-frame) has a rear travel seat with independently tested seat belt and ISOFIX anchorages. If you have questions about compatibility with your vehicle or specific child seat requirements, [get in touch](/contact) — we're happy to help.

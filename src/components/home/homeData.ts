@@ -24,7 +24,7 @@ export const featuredProduct = {
   name: m1.name,
   tagline: 'Steel U-shape seating frame with an M1 tested rear travel seat',
   description:
-    'Engineered for safety with integrated 3-point seatbelts and ISOFIX points. Quick bed conversion. Built in Essex by Romark Engineering.',
+    'Two rear travel seats with integrated 3-point seatbelts and ISOFIX points. Side benches are for stationary use only. Quick bed conversion. Built in Essex by Romark Engineering.',
   price: m1.price,
   image: m1.images[0],
   // Real cart payload for the basket JS in HomeLayout
@@ -59,7 +59,7 @@ const gridIds: Array<{ id: string; label: CategoryLabel; blurb: string }> = [
   {
     id: 'rear-pull-out-drawer-storage-system',
     label: 'Storage',
-    blurb: 'Tailgate-mounted pull-out storage. Powder-coated steel, tamper-proof locks.',
+    blurb: 'Rear pull-out storage, over 330 litres. Powder-coated aluminium, 220kg runners.',
   },
   {
     id: 'rear-pull-out-kitchen-pod',
@@ -69,17 +69,17 @@ const gridIds: Array<{ id: string; label: CategoryLabel; blurb: string }> = [
   {
     id: 'powder-coated-aluminium-front-facing-panels',
     label: 'Panels',
-    blurb: 'Precision laser-cut panels finished in matte powder coat. SWB & LWB.',
+    blurb: 'Precision laser-cut panels finished in textured black powder coat.',
   },
   {
     id: 'full-upholstery-kit-rear-seating-only',
     label: 'Upholstery',
-    blurb: '100+ fabric choices. High-density foam, reinforced stitching.',
+    blurb: '100+ fabric choices. Dual-density foam on 12mm birch plywood boards.',
   },
   {
     id: 'kitchen-pod-campervan-package',
     label: 'Kitchens',
-    blurb: 'Full pod bundle — worktop, sink, storage locker and integrated wiring.',
+    blurb: 'Kitchen pod, overhead locker and oak table system. 18mm solid oak worktop with LED lighting.',
   },
 ];
 

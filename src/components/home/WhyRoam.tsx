@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { ShieldCheck, Cog, MapPin, Users } from 'lucide-react';
 
 const features = [
-  { Icon: ShieldCheck, title: 'M1 Tested Travel Seat', body: 'Rear travel seat with integrated 3-point seatbelts and ISOFIX points, independently pull tested for seat belt anchorage strength to ECE R14.09 (M1 loads). Side bench sections are untested and for stationary use only.', meta: 'ECE 14.09' },
+  { Icon: ShieldCheck, title: 'M1 Tested Travel Seat', body: 'Two rear travel seats with integrated 3-point seatbelts and ISOFIX points, independently pull tested for seat belt anchorage strength to ECE R14.09 (M1 loads). Maximum two rear passengers when travelling. Side bench sections are untested and for stationary use only.', meta: 'ECE 14.09' },
   { Icon: Cog, title: 'Precision Engineered', body: 'Laser-cut frames. CNC-machined joinery. Powder-coated finishes. Built to tolerances the caravan industry has never seen.', meta: '±0.2mm tolerance' },
   { Icon: MapPin, title: 'Designed & Made in the UK', body: 'Manufactured by Romark Engineering Ltd in Essex. Protected by EU Registered Community Design RCD 015033319.', meta: 'RCD 015033319' },
   { Icon: Users, title: 'Nationwide Support', body: 'A network of 17 experienced installers from Essex to Scotland. Fit it yourself, or let a pro handle it.', meta: '17 Installers' },
