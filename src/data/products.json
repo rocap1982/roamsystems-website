@@ -452,12 +452,12 @@
       {
         "title": "SWB (Short Wheel Base)",
         "price": 1450,
-        "stripePriceId": null
+        "stripePriceId": "price_1Urwu8P8jCOedj2edFlUkBxo"
       },
       {
         "title": "LWB (Long Wheel Base)",
         "price": 1650,
-        "stripePriceId": null
+        "stripePriceId": "price_1UrwuBP8jCOedj2eWLSjX1DL"
       }
     ],
     "images": [
