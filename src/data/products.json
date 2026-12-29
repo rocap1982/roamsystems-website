@@ -411,7 +411,7 @@
   {
     "id": "kitchen-pod-campervan-package",
     "name": "Kitchen Pod Campervan Package",
-    "price": 1299,
+    "price": 1450,
     "compareAtPrice": null,
     "category": [
       "Kitchens"
@@ -433,7 +433,7 @@
     "description": "Experience the ultimate campervan kitchen setup with our Kitchen Pod Package, available in both SWB and LWB versions. Includes a fully equipped kitchen pod, overhead storage locker, and the innovative Sequoia table leg system with 18mm solid oak worktop and integrated LED lighting.",
     "features": [
       "Comprehensive kitchen solution with pod, overhead locker, and table system",
-      "CNC-cut poplar plywood construction",
+      "Aluminium chassis with lightweight ply doors",
       "Blum soft-close hinges and Legrabox drawer systems with push-to-open",
       "18mm solid oak worktop with integrated LED lighting",
       "Sequoia oak table leg system with matching solid oak table",
@@ -441,7 +441,8 @@
       "Available in SWB and LWB versions"
     ],
     "specs": {
-      "Material": "CNC-cut poplar plywood",
+      "Chassis": "Aluminium",
+      "Doors": "Lightweight ply",
       "Worktop": "18mm solid oak",
       "Hinges": "Blum soft-close",
       "Drawers": "Blum Legrabox, push-to-open",
@@ -449,9 +450,14 @@
     },
     "variants": [
       {
-        "title": "Default Title",
-        "price": 1299,
-        "stripePriceId": "price_1TVugfP8jCOedj2eMiVRV72p"
+        "title": "SWB (Short Wheel Base)",
+        "price": 1450,
+        "stripePriceId": null
+      },
+      {
+        "title": "LWB (Long Wheel Base)",
+        "price": 1650,
+        "stripePriceId": null
       }
     ],
     "images": [

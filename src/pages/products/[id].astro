@@ -193,7 +193,7 @@ const breadcrumbJsonLd = {
             >
               Add to Basket
             </button>
-            <p class="text-sm text-gray-500 text-center mb-8">Secure checkout powered by Stripe</p>
+            <p class="text-sm text-gray-500 text-center mb-8">{product.variants.every((v: any) => v.stripePriceId) ? 'Secure checkout powered by Stripe' : "Add to your basket and send us an enquiry. We'll confirm the details and arrange payment"}</p>
           )}
 
           <!-- Features -->

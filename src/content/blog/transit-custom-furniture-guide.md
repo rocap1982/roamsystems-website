@@ -54,7 +54,7 @@ The Transit Custom's side-entry layout makes it flexible for kitchen placement. 
 
 Our [Kitchen Pod Package](/products/kitchen-pod-campervan-package) is available in SWB and LWB versions and sits along the nearside wall. It includes:
 
-- CNC-cut poplar plywood construction
+- Aluminium chassis with lightweight ply doors
 - Blum soft-close hinges and Legrabox push-to-open drawers
 - 18mm solid oak worktop with integrated LED lighting underneath
 - Sequoia table leg system with matching solid oak table
