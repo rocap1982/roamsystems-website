@@ -59,7 +59,7 @@ Most UK campervan kitchen pods are built around a twin burner hob — typically 
 
 Things to check before you order:
 
-- **Is the hob included?** Many pods (including ours) are sold without the hob, so you can choose the model and fuel type that suits you. Check the cutout dimensions on the pod spec sheet to confirm compatibility.
+- **Is the hob included?** Many pods (including ours) are sold without the hob, sink or other appliances, so you can choose the model and fuel type that suits you. Check the cutout dimensions on the pod spec sheet to confirm compatibility.
 - **Gas locker requirements** — if you're running a gas hob, you'll need a sealed, ventilated gas locker fitted somewhere in the vehicle. This needs to comply with UK gas safety regulations for habitable vehicles.
 - **Electric alternatives** — induction hobs are growing in popularity for campervans with decent leisure battery setups, and they avoid the gas locker requirement entirely. Confirm the pod cutout dimensions match your chosen induction unit.
 
@@ -69,7 +69,7 @@ Things to check before you order:
 
 Campervan kitchens get hammered. Heat from cooking, moisture from washing up, knocks from kit being loaded in and out, and constant vibration from driving — all of it adds up. The materials you choose matter more than they would in a stationary kitchen.
 
-**Worktops** — solid oak is the standard for premium pods. It's hard-wearing, refinishable, and looks better with age. Our Kitchen Pod Package comes with a solid oak (18mm) or acrylic worktop with integrated LED lighting underneath, which makes evening cooking much easier in a van without overhead lights.
+**Worktops** — solid oak is the standard for premium pods. It's hard-wearing, refinishable, and looks better with age. Our Kitchen Pod Package comes with a solid oak (18mm) or acrylic worktop.
 
 **Chassis and doors** — our Kitchen Pod Package has an aluminium chassis with lightweight ply doors. Aluminium does not swell or warp in the humidity changes a van goes through. Cheaper laminated MDF tends to swell and delaminate around the sink and hob over time.
 
@@ -81,7 +81,7 @@ Campervan kitchens get hammered. Heat from cooking, moisture from washing up, kn
 
 A kitchen pod's storage needs to cover three things: cookware, food, and the bits-and-pieces that always end up homeless (tea towels, lighters, cutlery, washing-up liquid).
 
-The [Kitchen Pod Campervan Package](/products/kitchen-pod-campervan-package) includes the pod itself plus an overhead locker, which gives you a clear separation: heavy items (pans, stove) in the lower pod, lighter and more frequently accessed items (mugs, food) in the locker above. That split is much more usable than a single tall cupboard.
+The [Kitchen Pod Campervan Package](/products/kitchen-pod-campervan-package) is the kitchen carcass, doors and worktop. Adding our overhead locker, sold separately, gives you a clear separation: heavy items (pans, stove) in the lower pod, lighter and more frequently accessed items (mugs, food) in the locker above. That split is much more usable than a single tall cupboard.
 
 For drier goods and longer trips, pairing a pod with under-bed storage like our [Central Under Bed Pull-Out Drawer Storage](/products/central-under-bed-pull-out-drawer-storage) (200+ litres) or [Rear Pull-Out Drawer Storage System](/products/rear-pull-out-drawer-storage-system) (330+ litres) gives you proper pantry space without crowding the kitchen footprint.
 
@@ -89,7 +89,7 @@ For drier goods and longer trips, pairing a pod with under-bed storage like our 
 
 ## Lighting and Power
 
-A kitchen pod that's nice during the day can become genuinely difficult to use after dark if the lighting is wrong. Integrated LED strips under the locker or worktop edge make a big difference — they light the worktop directly without dazzling the rest of the van. The overhead locker on our package has integrated water-resistant LED under-lighting for this reason.
+A kitchen pod that's nice during the day can become genuinely difficult to use after dark if the lighting is wrong. Integrated LED strips under the locker or worktop edge make a big difference — they light the worktop directly without dazzling the rest of the van. Our overhead locker, sold separately, has integrated water-resistant LED under-lighting for this reason.
 
 Don't forget USB points and 12 V sockets near the pod — they'll be used constantly for charging, lights, fans, and small appliances.
 

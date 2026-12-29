@@ -430,14 +430,14 @@
       "renault-trafic",
       "nissan-primastar"
     ],
-    "description": "Experience the ultimate campervan kitchen setup with our Kitchen Pod Package, available in both SWB and LWB versions. Includes a kitchen pod with a solid oak or acrylic worktop, overhead storage locker, Sequoia table leg system and integrated LED lighting.",
+    "description": "Campervan kitchen pod with an aluminium chassis, lightweight ply doors and a solid oak or acrylic worktop. Available in SWB and LWB versions. Supplied as the kitchen carcass, doors and worktop only. Appliances and sink are not included.",
+    "note": "You receive the kitchen carcass, doors and worktop only. The hob, oven, sink, tap and all other appliances and accessories are not included. Photos show an earlier kitchen fitted with appliances and are for illustration only. New photos to follow.",
     "features": [
-      "Comprehensive kitchen solution with pod, overhead locker, and table system",
+      "Includes kitchen carcass, doors and worktop",
       "Aluminium chassis with lightweight ply doors",
-      "Blum soft-close hinges and Legrabox drawer systems with push-to-open",
-      "Solid oak (18mm) or acrylic worktop, with integrated LED lighting",
-      "Sequoia oak table leg system with matching solid oak table",
-      "Space for twin burner hob",
+      "Blum soft-close hinges",
+      "Solid oak (18mm) or acrylic worktop",
+      "Appliances and sink not included",
       "Available in SWB and LWB versions"
     ],
     "specs": {
@@ -445,8 +445,7 @@
       "Doors": "Lightweight ply",
       "Worktop": "Solid oak (18mm) or acrylic",
       "Hinges": "Blum soft-close",
-      "Drawers": "Blum Legrabox, push-to-open",
-      "Table": "Sequoia system with solid oak"
+      "Not included": "Hob, oven, sink, tap or any other appliance"
     },
     "variants": [
       {

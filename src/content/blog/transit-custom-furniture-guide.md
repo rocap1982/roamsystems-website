@@ -55,12 +55,12 @@ The Transit Custom's side-entry layout makes it flexible for kitchen placement. 
 Our [Kitchen Pod Package](/products/kitchen-pod-campervan-package) is available in SWB and LWB versions and sits along the nearside wall. It includes:
 
 - Aluminium chassis with lightweight ply doors
-- Blum soft-close hinges and Legrabox push-to-open drawers
-- Solid oak (18mm) or acrylic worktop with integrated LED lighting underneath
-- Sequoia table leg system with matching solid oak table
-- Space for a twin burner hob
+- Blum soft-close hinges
+- Solid oak (18mm) or acrylic worktop
 
-It's a comprehensive kitchen solution that also gives you a proper dining surface when needed. The [Aluminium Overhead Locker](/products/aluminium-overhead-locker) can be fitted directly above for additional storage — useful for plates, mugs, and dry food. It features Blum soft-close hinges and water-resistant LED lighting underneath.
+It is supplied as the kitchen carcass, doors and worktop only. The hob, sink and other appliances are not included.
+
+The [Aluminium Overhead Locker](/products/aluminium-overhead-locker) is sold separately and can be fitted directly above for additional storage — useful for plates, mugs, and dry food. It features Blum soft-close hinges and water-resistant LED lighting underneath.
 
 ### Rear Pull-Out Kitchen
 
