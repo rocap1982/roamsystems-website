@@ -79,7 +79,7 @@ const gridIds: Array<{ id: string; label: CategoryLabel; blurb: string }> = [
   {
     id: 'kitchen-pod-campervan-package',
     label: 'Kitchens',
-    blurb: 'Kitchen pod, overhead locker and oak table system. 18mm solid oak worktop with LED lighting.',
+    blurb: 'Kitchen pod, overhead locker and oak table system. Solid oak or acrylic worktop with LED lighting.',
   },
 ];
 

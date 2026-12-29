@@ -56,7 +56,7 @@ Our [Kitchen Pod Package](/products/kitchen-pod-campervan-package) is available 
 
 - Aluminium chassis with lightweight ply doors
 - Blum soft-close hinges and Legrabox push-to-open drawers
-- 18mm solid oak worktop with integrated LED lighting underneath
+- Solid oak (18mm) or acrylic worktop with integrated LED lighting underneath
 - Sequoia table leg system with matching solid oak table
 - Space for a twin burner hob
 

@@ -430,12 +430,12 @@
       "renault-trafic",
       "nissan-primastar"
     ],
-    "description": "Experience the ultimate campervan kitchen setup with our Kitchen Pod Package, available in both SWB and LWB versions. Includes a fully equipped kitchen pod, overhead storage locker, and the innovative Sequoia table leg system with 18mm solid oak worktop and integrated LED lighting.",
+    "description": "Experience the ultimate campervan kitchen setup with our Kitchen Pod Package, available in both SWB and LWB versions. Includes a kitchen pod with a solid oak or acrylic worktop, overhead storage locker, Sequoia table leg system and integrated LED lighting.",
     "features": [
       "Comprehensive kitchen solution with pod, overhead locker, and table system",
       "Aluminium chassis with lightweight ply doors",
       "Blum soft-close hinges and Legrabox drawer systems with push-to-open",
-      "18mm solid oak worktop with integrated LED lighting",
+      "Solid oak (18mm) or acrylic worktop, with integrated LED lighting",
       "Sequoia oak table leg system with matching solid oak table",
       "Space for twin burner hob",
       "Available in SWB and LWB versions"
@@ -443,7 +443,7 @@
     "specs": {
       "Chassis": "Aluminium",
       "Doors": "Lightweight ply",
-      "Worktop": "18mm solid oak",
+      "Worktop": "Solid oak (18mm) or acrylic",
       "Hinges": "Blum soft-close",
       "Drawers": "Blum Legrabox, push-to-open",
       "Table": "Sequoia system with solid oak"

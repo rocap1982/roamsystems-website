@@ -69,7 +69,7 @@ Things to check before you order:
 
 Campervan kitchens get hammered. Heat from cooking, moisture from washing up, knocks from kit being loaded in and out, and constant vibration from driving — all of it adds up. The materials you choose matter more than they would in a stationary kitchen.
 
-**Worktops** — solid oak is the standard for premium pods. It's hard-wearing, refinishable, and looks better with age. Our Kitchen Pod Package uses an 18 mm solid oak worktop with integrated LED lighting underneath, which makes evening cooking much easier in a van without overhead lights.
+**Worktops** — solid oak is the standard for premium pods. It's hard-wearing, refinishable, and looks better with age. Our Kitchen Pod Package comes with a solid oak (18mm) or acrylic worktop with integrated LED lighting underneath, which makes evening cooking much easier in a van without overhead lights.
 
 **Chassis and doors** — our Kitchen Pod Package has an aluminium chassis with lightweight ply doors. Aluminium does not swell or warp in the humidity changes a van goes through. Cheaper laminated MDF tends to swell and delaminate around the sink and hob over time.
 
@@ -111,7 +111,7 @@ A good campervan kitchen pod is the difference between cooking being a pleasure 
 
 - **Size to your wheelbase** — SWB or LWB, don't compromise on fit
 - **Choose your layout** — static, pull-out, or both, based on how you'll cook
-- **Pick materials that last** — solid oak worktops, aluminium chassis, quality hinges and runners
+- **Pick materials that last** — solid oak or acrylic worktops, aluminium chassis, quality hinges and runners
 - **Plan storage holistically** — pod plus overhead locker plus under-bed storage
 - **Light it properly** — integrated LED makes daily use much better
 - **Match the rest of the build** — system design beats piecing it together
