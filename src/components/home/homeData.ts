@@ -129,8 +129,6 @@ export const vehicles = [
   'VW T6',
   'VW T6.1',
   'Ford Transit Custom',
-  'Renault Trafic',
-  'Nissan Primastar',
 ];
 
 // --- Trust marquee items ---

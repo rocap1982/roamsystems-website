@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import products from '../../data/products.json';
 import vehicles from '../../data/vehicles.json';
+import { isFitmentConfirmed } from '../../lib/fitment';
 
 export function getStaticPaths() {
   return products.map(product => ({
@@ -21,7 +22,7 @@ function truncateAtWord(text: string, max: number): string {
 }
 const metaDescription = (product as any).metaDescription || truncateAtWord(product.description, 155);
 
-const compatibleVehicles = vehicles.filter(v => v.compatibleProducts.includes(product.id));
+const compatibleVehicles = vehicles.filter(v => v.compatibleProducts.includes(product.id) && isFitmentConfirmed(v.id));
 
 const productJsonLd = {
   "@context": "https://schema.org",
@@ -249,6 +250,7 @@ const breadcrumbJsonLd = {
             </a>
           ))}
         </div>
+        <p class="mt-4 text-sm text-gray-600">Renault Trafic or Nissan Primastar? <a href="/contact" class="text-roam-orange hover:underline">Contact us to confirm fitment</a> before ordering.</p>
       </div>
     </section>
   )}

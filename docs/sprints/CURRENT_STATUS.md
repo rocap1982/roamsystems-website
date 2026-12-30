@@ -66,5 +66,5 @@ None. (2026-06-12: Stripe ToS URL set by owner; terms-acceptance change deployed
 ## Notes / Decisions
 
 - Plan `docs/plans/005-automated-seo-marketing.md` (approved + implemented)
-- 6 vehicles (T5, T6, T6.1, Transit Custom, Renault Trafic, Nissan Primastar). All surfaces now consistent: `vehicle.compatibleProducts`, product-side `compatibleVehicles`, Merchant-feed `custom_label_0` (label map), and `/vehicles` copy all name all 6 (AUDIT-2026-06-08-005/006 resolved).
+- **Trafic and Primastar fitment is unconfirmed** (owner, 2026-12-30: neither fitted nor measured). All compatibility claims removed; both pages say contact us to confirm. List lives in `src/lib/fitment.ts`. Superseded note: 6 vehicles (T5, T6, T6.1, Transit Custom, Renault Trafic, Nissan Primastar). All surfaces now consistent: `vehicle.compatibleProducts`, product-side `compatibleVehicles`, Merchant-feed `custom_label_0` (label map), and `/vehicles` copy all name all 6 (AUDIT-2026-06-08-005/006 resolved).
 - Marketing API requires `MARKETING_API_TOKEN` Bearer auth (set on Railway before first use)

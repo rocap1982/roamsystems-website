@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import vehicles from '../../data/vehicles.json';
 import products from '../../data/products.json';
+import { isFitmentConfirmed } from '../../lib/fitment';
 
 export function getStaticPaths() {
   return vehicles.map(vehicle => ({
@@ -11,6 +12,7 @@ export function getStaticPaths() {
 }
 
 const { vehicle } = Astro.props;
+const fitmentConfirmed = isFitmentConfirmed(vehicle.id);
 
 // Get compatible products for this vehicle
 const compatibleProducts = products.filter(p => vehicle.compatibleProducts.includes(p.id));
@@ -26,7 +28,7 @@ const breadcrumbJsonLd = {
 };
 ---
 
-<Layout title={vehicle.name} description={`${vehicle.name} campervan furniture — seating frames, kitchen pods, storage & upholstery. UK made. Shop online.`}>
+<Layout title={vehicle.name} description={fitmentConfirmed ? `${vehicle.name} campervan furniture — seating frames, kitchen pods, storage & upholstery. UK made. Shop online.` : `Converting a ${vehicle.name}? Contact ROAM Systems to confirm fitment before ordering campervan seating, kitchen pods or storage.`}>
 
   <!-- BreadcrumbList JSON-LD -->
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
@@ -53,6 +55,9 @@ const breadcrumbJsonLd = {
         </div>
         <h1 class="font-heading text-4xl md:text-5xl font-extrabold mb-4">{vehicle.name}</h1>
         <p class="text-gray-300 text-lg">{vehicle.description}</p>
+        {!fitmentConfirmed && (
+          <a href="/contact" class="inline-block mt-6 bg-roam-orange hover:bg-roam-orange-dark text-white font-heading font-bold py-3 px-6 rounded-lg transition-colors">Contact us to confirm fitment</a>
+        )}
       </div>
     </div>
   </section>
@@ -60,7 +65,7 @@ const breadcrumbJsonLd = {
   <!-- Compatible Furniture -->
   <section class="py-12 bg-roam-light">
     <div class="max-w-7xl mx-auto px-4">
-      <h2 class="font-heading text-2xl font-bold mb-8">Compatible Furniture ({compatibleProducts.length} products)</h2>
+      <h2 class="font-heading text-2xl font-bold mb-8">{fitmentConfirmed ? `Compatible Furniture (${compatibleProducts.length} products)` : 'Our Furniture (confirm fitment before ordering)'}</h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
         {compatibleProducts.map((product) => (
           <div class="group bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100">
@@ -85,7 +90,14 @@ const breadcrumbJsonLd = {
               </div>
             </a>
             <div class="px-6 pb-6">
-              {product.madeToOrder ? (
+              {!fitmentConfirmed ? (
+                <a
+                  href={`/products/${product.id}`}
+                  class="block w-full text-center bg-roam-orange hover:bg-roam-orange-dark text-white font-heading font-bold py-3 px-6 rounded-lg transition-colors"
+                >
+                  View Product
+                </a>
+              ) : product.madeToOrder ? (
                 <a
                   href={`/products/${product.id}`}
                   class="enquiry-link block w-full text-center bg-roam-orange hover:bg-roam-orange-dark text-white font-heading font-bold py-3 px-6 rounded-lg transition-colors"

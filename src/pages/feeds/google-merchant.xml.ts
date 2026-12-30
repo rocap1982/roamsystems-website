@@ -1,3 +1,4 @@
+import { isFitmentConfirmed } from '../../lib/fitment';
 import type { APIRoute } from 'astro';
 import products from '../../data/products.json';
 
@@ -40,6 +41,7 @@ function buildItem(product: (typeof products)[number]): string {
   const availability = product.madeToOrder ? 'preorder' : 'in_stock';
 
   const compatibleVehicles = product.compatibleVehicles
+    .filter(isFitmentConfirmed)
     .map((v) => VEHICLE_LABEL_MAP[v] || v)
     .join(', ');
 
