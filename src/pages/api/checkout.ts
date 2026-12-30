@@ -69,8 +69,6 @@ export const POST: APIRoute = async ({ request }) => {
               { label: 'VW Transporter T6', value: 'vwT6' },
               { label: 'VW Transporter T6.1', value: 'vwT61' },
               { label: 'Ford Transit Custom', value: 'fordTransitCustom' },
-              { label: 'Renault Trafic', value: 'renaultTrafic' },
-              { label: 'Nissan Primastar', value: 'nissanPrimastar' },
               { label: 'Other / not listed', value: 'other' },
             ],
           },

@@ -3,8 +3,8 @@ import { Search, Send, PhoneCall, Truck } from 'lucide-react';
 
 const steps = [
   { num: '01', title: 'Browse & Choose', desc: 'Explore the range. Spec your build. Add to basket.', Icon: Search },
-  { num: '02', title: 'Send Enquiry', desc: 'Submit your basket with vehicle and fitment details.', Icon: Send },
-  { num: '03', title: 'We Call You', desc: 'Direct line to the workshop. Confirm and schedule.', Icon: PhoneCall },
+  { num: '02', title: 'Pay or Enquire', desc: 'Pay by card, or send us your basket as an enquiry.', Icon: Send },
+  { num: '03', title: 'Questions?', desc: 'Direct line to the workshop. Check fitment and spec before you order.', Icon: PhoneCall },
   { num: '04', title: 'Built & Delivered', desc: 'Precision-built to order. Delivered UK-wide.', Icon: Truck },
 ];
 

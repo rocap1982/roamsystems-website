@@ -59,7 +59,7 @@ Creates a Stripe Checkout session for standard products.
 - **Session params**: `shipping_address_collection` (GB only), `phone_number_collection` (enabled), `custom_fields` (vehicle dropdown + optional year/reg text), `automatic_tax` (enabled), `consent_collection.terms_of_service` (**required** — customer must tick "I agree to the Terms of Service" before paying; Stripe records `consent.terms_of_service: 'accepted'` on the session), `custom_text.terms_of_service_acceptance` (links to `/policies/terms`), `customer_creation` (always), `shipping_options` (from `STRIPE_SHIPPING_RATE_ID` env var)
 - **Account prerequisite**: the Stripe account must have a Terms of Service URL set in Dashboard → Settings → Business → Public details, or session creation fails. (Plan: `docs/plans/2026-06-11-terms-acceptance-and-ip.md`)
 - **Custom fields**:
-  - `vehicle` (dropdown, required) — values: `vwT5`, `vwT6`, `vwT61`, `fordTransitCustom`, `renaultTrafic`, `nissanPrimastar`, `other`. Value→label map lives in `src/lib/email.ts` (`VEHICLE_LABELS`) and must stay in sync with the dropdown options.
+  - `vehicle` (dropdown, required) — values: `vwT5`, `vwT6`, `vwT61`, `fordTransitCustom`, `other`. (`renaultTrafic` and `nissanPrimastar` removed 2026-12-30, fitment unconfirmed; their labels stay in `email.ts` for past orders.) Value→label map lives in `src/lib/email.ts` (`VEHICLE_LABELS`) and must stay in sync with the dropdown options.
   - `vehicleYearReg` (text, optional, max 50 chars) — vehicle year / registration.
 - **Success redirect**: `/checkout/success?session_id={CHECKOUT_SESSION_ID}`
 - **Cancel redirect**: `/checkout/cancel`

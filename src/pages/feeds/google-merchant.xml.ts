@@ -7,7 +7,7 @@ export const prerender = true;
 const SITE_URL = 'https://www.roamsystems.co.uk';
 const BRAND = 'ROAM Systems';
 const VAT_RATE = 1.2;
-const SHIPPING_PRICE = '130.00 GBP';
+const SHIPPING_PRICE = '156.00 GBP'; // £130 + VAT, matches the Stripe shipping rate
 const SHIPPING_COUNTRY = 'UK';
 const PRODUCT_TYPE =
   'Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Interior Fittings';

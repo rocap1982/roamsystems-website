@@ -9,8 +9,9 @@ const faqs = [
   { q: 'Can I customise my order?', a: '100+ fabric options across the upholstery range, plus configuration choices across frames, kitchens and storage. Bespoke layouts can be accommodated — contact us with your requirements.' },
   { q: 'Do I need professional installation?', a: 'The seating frame must be installed by a competent person in accordance with our current instructions, using the fixings and reinforcement parts supplied. We recommend one of our experienced installers. In the rear travel seat, a seated occupant\'s head can be close to the D pillar (the rear structural pillar of the van). How close depends on the vehicle and on where the seat is installed. At the rearmost positions the seat suits children and occupants up to approximately 1.68m (5ft 6in). Taller occupants need the seat installed further forward so that their head is clear of the D pillar. Head clearance is not covered by the tests. Your installer must check it for the tallest person who will travel in the seat. Storage, kitchens and panels are designed for straightforward self-fit with basic tools.' },
   { q: 'How long does delivery take?', a: 'Lead time is 2-4 weeks for stocked items (bespoke trimming up to 6 weeks). UK delivery is 3–5 working days from dispatch.' },
+  { q: 'How much is delivery?', a: 'UK pallet delivery is £130 + VAT (£156 inc. VAT) per order. It is added at checkout.' },
   { q: 'Do you offer a warranty?', a: 'Yes — all ROAM products come with a manufacturer warranty. Full terms are supplied with your order.' },
-  { q: 'How do I place an order?', a: 'Add items to your basket and send an enquiry. We will call you to confirm spec, lead time and arrange payment — no surprise checkouts.' },
+  { q: 'How do I place an order?', a: 'Add items to your basket, then pay by card or send an enquiry. If you send an enquiry, we will contact you to confirm spec, lead time and payment. Upholstery is by enquiry only.' },
   { q: 'Do you deliver internationally?', a: 'Currently we deliver UK-wide only. For international enquiries, contact us directly and we can discuss options.' },
 ];
 

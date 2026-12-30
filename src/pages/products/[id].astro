@@ -180,7 +180,7 @@ const breadcrumbJsonLd = {
             >
               Send Enquiry
             </button>
-            <p class="text-sm text-gray-500 text-center mb-8">This is a made-to-order product &mdash; send us an enquiry and we'll discuss your requirements</p>
+            <p class="text-sm text-gray-500 text-center mb-8">This is a made-to-order product &mdash; send us an enquiry and we'll discuss your requirements. UK pallet delivery is £130 + VAT per order</p>
           ) : (
             <button
               id="add-to-cart"
@@ -194,7 +194,8 @@ const breadcrumbJsonLd = {
             >
               Add to Basket
             </button>
-            <p class="text-sm text-gray-500 text-center mb-8">{product.variants.every((v: any) => v.stripePriceId) ? 'Secure checkout powered by Stripe' : "Add to your basket and send us an enquiry. We'll confirm the details and arrange payment"}</p>
+            <p class="text-sm text-gray-500 text-center mb-2">{product.variants.every((v: any) => v.stripePriceId) ? 'Secure checkout powered by Stripe' : "Add to your basket and send us an enquiry. We'll confirm the details and arrange payment"}</p>
+            <p class="text-sm text-gray-500 text-center mb-8">UK pallet delivery is £130 + VAT per order. <a href="/delivery" class="text-roam-orange hover:underline">Delivery information</a></p>
           )}
 
           <!-- Features -->
